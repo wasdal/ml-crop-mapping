@@ -1,0 +1,15 @@
+# One config per state and year. Copy this file, change the values, rerun.
+state_uf: MT              # two-letter state code
+state_ibge_code: 51       # IBGE code (MT=51, PR=41, GO=52, MS=50)
+year: 2024                # TESSERA calendar year = safrinha harvest year
+boundary_file: data/boundaries/MT.gpkg   # state polygon, EPSG:4674 or 4326
+workdir: runs/MT_2024     # everything this run writes goes here
+tile_deg: 0.1             # processing tile size in degrees
+classes:                  # legend; 0 is reserved for nodata
+  1: safrinha_corn
+  2: second_season_cotton
+  3: other_second_crop
+  4: single_crop_or_fallow
+  5: non_crop
+target_class: 1
+n_workers: 4

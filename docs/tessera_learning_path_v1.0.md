@@ -130,9 +130,9 @@ geotessera coverage --country Brazil --year 2024 --output outputs/m00/coverage_b
 
 ### Checkpoint
 
-- [ ] `m00_smoke.py` runs and prints a 128-number vector.
-- [ ] Your notebook lists the status for 9 years at Sorriso, a lake and the ocean.
-- [ ] You can say, in one sentence, what one embedding represents (one pixel, one calendar year, 128 numbers).
+- [x] `m00_smoke.py` runs and prints a 128-number vector.
+- [x] Your notebook lists the status for 9 years at Sorriso, a lake and the ocean.
+- [x] You can say, in one sentence, what one embedding represents (one pixel, one calendar year, 128 numbers).
 
 ---
 

@@ -43,7 +43,7 @@ python -m scripts.m00_smoke
 
 | Path | Contents |
 |---|---|
-| `docs/` | The learning path and the companion review on AI for crop classification and area estimation |
+| `docs/` | The learning path, plus background reading (crop classification review, Zarr notes) |
 | `scripts/` | One script per module (`mXX_*.py`) |
 | `places.py`, `lib/` | Named sample points (lon, lat) used across modules |
 | `notebook.md` | Lab notebook: findings and labelled sample points |

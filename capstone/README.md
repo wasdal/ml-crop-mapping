@@ -1,6 +1,6 @@
 # tcorn: TESSERA second-season crop area pipeline
 
-Companion code for the TESSERA Hands-On Learning Path (version 1.0). Written for geotessera 0.11.1.
+Companion code for the TESSERA Hands-On Learning Path. Written for geotessera 0.11.1.
 **Not yet run end to end**: Module 9 of the learning path is where you run and debug it on a small area.
 
 | Module | What it does |

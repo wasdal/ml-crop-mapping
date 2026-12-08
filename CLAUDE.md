@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A personal learning workspace for the **TESSERA Hands-On Learning Path v1.0** (`docs/tessera_learning_path_v1.0.md`). TESSERA publishes precomputed 128-dim embeddings per 10 m pixel per calendar year (2017–2025); the path goes from reading single pixels to a state-level safrinha (second-season) corn area estimate for Mato Grosso, Brazil.
+A personal learning workspace for the **TESSERA Hands-On Learning Path** (`docs/tessera_learning_path.md`). TESSERA publishes precomputed 128-dim embeddings per 10 m pixel per calendar year (2017–2025); the path goes from reading single pixels to a state-level safrinha (second-season) corn area estimate for Mato Grosso, Brazil.
 
-**Use only `docs/tessera_learning_path_v1.0.md` as a reference.** Every other file in `docs/` is the user's personal reading: don't read it, cite it, follow its advice or follow "Review §…" pointers into it.
+**Use only `docs/tessera_learning_path.md` as a reference.** Every other file in `docs/` is the user's personal reading: don't read it, cite it, follow its advice or follow "Review §…" pointers into it.
 
 The user is working through the modules in order (Module 0 done). Treat it as a learning project: the path asks the learner to **type code themselves** for Modules 1–4, so explain and guide rather than writing whole module solutions unless asked.
 
@@ -34,9 +34,10 @@ geotessera info
 
 | Path | Role |
 |---|---|
-| `docs/tessera_learning_path_v1.0.md` | The only reference: module instructions, Appendix A API cheat sheet, Appendix B troubleshooting. Read the relevant module before helping with it. |
+| `docs/tessera_learning_path.md` | The only reference: module instructions, Appendix A API cheat sheet, Appendix B troubleshooting. Read the relevant module before helping with it. |
 | `docs/` (everything else) | The user's personal reading. Not a reference; don't use. |
-| `scripts/mXX_*.py` | One hands-on script per module, `XX` = two-digit module number. The path says to put these in `notebooks/`; this repo uses `scripts/` and `notebooks/` stays empty. |
+| `scripts/mXX_*.py` | Python scripts, one per module step, `XX` = two-digit module number. |
+| `notebooks/` | Jupyter notebooks (`.ipynb`), e.g. `notebooks/capstone.ipynb` for capstone steps C1–C5. |
 | `places.py` | Shared registry of named sample points (`Place` instances) that scripts import with `from places import *`. |
 | `lib/places.py` | The `Place` / `_2DCoord` classes behind it. `Place.x` is lon, `Place.y` is lat. |
 | `notebook.md` | Lab notebook: an **Insights** section and a **Sample points** table. The capstone report is built from it. |

@@ -1,6 +1,6 @@
 # ml-crop-mapping
 
-My working repo for the **TESSERA Hands-On Learning Path v1.0**: learning to map crops and estimate crop area from [TESSERA](https://github.com/ucam-eo/geotessera) satellite embeddings.
+My working repo for the **TESSERA Hands-On Learning Path**: learning to map crops and estimate crop area from [TESSERA](https://github.com/ucam-eo/geotessera) satellite embeddings.
 
 TESSERA is a foundation model that summarises a full year of Sentinel-1 and Sentinel-2 imagery for every 10 m pixel as 128 numbers (an *embedding*). Embeddings are precomputed for 2017–2025, so the work here is reading them, not running the model. The path goes from probing single pixels to a state-level estimate of **safrinha (second-season) corn area in Mato Grosso, Brazil**, with a 95% confidence interval, compared with official IBGE/CONAB statistics.
 
@@ -44,7 +44,8 @@ python -m scripts.m00_smoke
 | Path | Contents |
 |---|---|
 | `docs/` | The learning path, plus background reading (crop classification review, Zarr notes) |
-| `scripts/` | One script per module (`mXX_*.py`) |
+| `scripts/` | Python scripts, one per module step (`mXX_*.py`) |
+| `notebooks/` | Jupyter notebooks |
 | `places.py`, `lib/` | Named sample points (lon, lat) used across modules |
 | `notebook.md` | Lab notebook: findings and labelled sample points |
 | `capstone/` | `tcorn` package for the capstone pipeline (not yet run end to end) |

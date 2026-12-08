@@ -1,4 +1,4 @@
-# TESSERA Hands-On Learning Path — version 1.0
+# TESSERA Hands-On Learning Path
 
 **From your first embedding to a state-level safrinha corn area estimate**
 
@@ -84,14 +84,16 @@ Pin the geotessera version for the whole path. The library is moving fast (0.7 t
 **Step 2. Create the project folder.**
 
 ```bash
-mkdir -p ~/learning/tessera/{outputs,data,notebooks,capstone}
+mkdir -p ~/learning/tessera/{outputs,data,scripts,notebooks,capstone}
 cd ~/learning/tessera
 echo "# TESSERA lab notebook" > notebook.md
 ```
 
 Copy the `capstone/` folder that came with this path into `~/learning/tessera/capstone/`.
 
-**Step 3. Smoke test.** Create `notebooks/m00_smoke.py`:
+Python scripts (`.py`) go in `scripts/`, one per module step, named `mXX_<topic>.py`. Jupyter notebooks (`.ipynb`) go in `notebooks/`.
+
+**Step 3. Smoke test.** Create `scripts/m00_smoke.py`:
 
 ```python
 from geotessera import GeoTesseraZarr
@@ -105,7 +107,13 @@ vec, status = gt.probe(-55.71, -12.55, year=2024)
 print(status, vec.shape, vec[:8])
 ```
 
-Run it. You should see something like:
+Run it from the project folder:
+
+```bash
+python -m scripts.m00_smoke
+```
+
+Running it as a module (`-m`) keeps the project folder on Python's import path, so later scripts can import shared files from it. You should see something like:
 
 ```
 Years available: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
@@ -164,7 +172,7 @@ geotessera coverage --country Brazil --year 2024 --output outputs/m00/coverage_b
 
 Write their (lon, lat) in your notebook.
 
-**Step 2. Compare them.** `notebooks/m01_similarity.py`:
+**Step 2. Compare them.** `scripts/m01_similarity.py`:
 
 ```python
 import numpy as np
@@ -267,7 +275,7 @@ Read: TESSERA v1 paper (arXiv 2506.20380), sections on method and downstream tas
 
 ### Hands-on
 
-**Step 1. Read raw int8 data and dequantise it yourself.** `notebooks/m02_quant.py`:
+**Step 1. Read raw int8 data and dequantise it yourself.** `scripts/m02_quant.py`:
 
 ```python
 import numpy as np
@@ -424,7 +432,7 @@ print("rows streamed:", rows)
 
 Work in a 20 × 20 km box with lots of agriculture, e.g. around Lucas do Rio Verde: `BOX = (-56.05, -13.15, -55.85, -12.95)`.
 
-**Step 1. PCA false colour.** `notebooks/m04_unsupervised.py`:
+**Step 1. PCA false colour.** `scripts/m04_unsupervised.py`:
 
 ```python
 import numpy as np
@@ -521,7 +529,7 @@ So a soy→corn pixel in year Y shows: high (soy) → sharp drop (Jan–Feb harv
 
 ### Hands-on
 
-**Step 1. NDVI time series for a point** (not run here). `notebooks/m05_ndvi.py`:
+**Step 1. NDVI time series for a point** (not run here). `scripts/m05_ndvi.py`:
 
 ```python
 # pip install odc-stac

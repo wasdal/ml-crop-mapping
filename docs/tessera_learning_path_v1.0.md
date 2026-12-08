@@ -148,7 +148,7 @@ geotessera coverage --country Brazil --year 2024 --output outputs/m00/coverage_b
 - Two common ways to compare vectors:
   - **Euclidean distance**: how far apart the two points are in 128-dimensional space.
   - **Cosine similarity**: how much they point in the same direction, from -1 to 1. Most TESSERA work uses this.
-- TESSERA was trained so that the *same* pixel, observed through different random subsets of the year's images, gets the *same* embedding. So the embedding captures the stable character of a pixel-year: its land cover and how it changed through the season.
+- TESSERA was trained so that the *same* pixel, observed through different random subsets of the year's images, gets the *same* embedding. So **the embedding captures the stable character of a pixel-year: its land cover and how it changed through the season**.
 
 ### Hands-on
 

@@ -39,7 +39,8 @@ geotessera info
 | `scripts/mXX_*.py` | Python scripts, one per module step, `XX` = two-digit module number. |
 | `notebooks/` | Jupyter notebooks (`.ipynb`), e.g. `notebooks/capstone.ipynb` for capstone steps C1–C5. |
 | `places.py` | Shared registry of named sample points (`Place` instances) that scripts import with `from places import *`. |
-| `lib/places.py` | The `Place` / `_2DCoord` classes behind it. `Place.x` is lon, `Place.y` is lat. |
+| `lib/places.py` | The `Place` / `_2DCoord` classes behind it. `Place.x` is lon, `Place.y` is lat. `Place.coords` gives `(lon, lat)` for `probe(*place.coords, year)`; `Place.abbrev` gives initials for labels. |
+| `lib/distances.py` | Shared similarity helpers (`cosine(a, b)`), imported by scripts and notebooks as `from lib.distances import cosine`. |
 | `notebook.md` | Lab notebook: an **Insights** section and a **Sample points** table. The capstone report is built from it. |
 | `outputs/module_N/` | Files each module writes (the path says `outputs/mXX/`; follow the repo). Gitignored. |
 | `data/` | Downloaded inputs. Gitignored. |
@@ -48,7 +49,7 @@ geotessera info
 
 How the pieces connect:
 
-- `scripts/` and `places.py` import from the repo root (`places.py` itself imports `lib.places`), so scripts only work when the root is on `sys.path`, i.e. run with `python -m scripts.<name>` from the root.
+- `scripts/`, `notebooks/` and `places.py` import from the repo root (`places.py` itself imports `lib.places`), so they only work when the root is on `sys.path`; for scripts that means running them with `python -m scripts.<name>` from the root.
 - `places.py` and the `notebook.md` sample-points table describe the same points and must stay in sync: the table's last column gives each point's `places.py` name. New land-cover points follow `MT_<Class>_<Location>` (ASCII only, e.g. `MT_Savanna_Chapada_dos_Guimaraes`); the three older points (`MT_Sorriso_1`, `MT_Lago_de_Manso`, `South_Atlantic`) predate that convention.
 - Later modules reuse earlier modules' outputs from `outputs/`, so don't delete or rename files there.
 

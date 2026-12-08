@@ -7,3 +7,6 @@ pip install -r requirements.txt
 ## Geotessera
 
 - geotessera info
+
+## Jupyter (run from the repo root so notebooks can import places and lib)
+PYTHONPATH=. jupyter lab

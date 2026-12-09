@@ -18,7 +18,7 @@ Read the full diff (`git diff HEAD` plus the untracked files) and decide, for ea
 
 - `CLAUDE.md`: layout table, "How the pieces connect", environment and commands, conventions, capstone notes (for example a new top-level folder, a new script naming pattern, a new dependency, `capstone/runs/` getting gitignored).
 - `README.md`: anything it says about the layout, setup or progress.
-- `notebook.md`: the sample-points table must match the `Place` instances in `places.py` (the last column is the `places.py` name). New points follow `MT_<Class>_<Location>`.
+- `lab-notebook.md`: the sample-points table must match the `LandUse` instances in `places.py` (the last column is the `places.py` name). New points follow `MT_<Class>_<Location>`.
 - `requirements.txt`: new third-party imports in `scripts/`, `notebooks/`, `lib/` or `capstone/` need an entry. Never change the `geotessera==0.11.1` pin.
 - `.gitignore`: new generated or downloaded folders.
 - `commands.md` is the user's personal cheat sheet: suggest additions, don't edit it.

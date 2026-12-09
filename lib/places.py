@@ -53,7 +53,7 @@ class Place:
 
 
 class LandUseClass(Enum):
-    """Land-use classes used for the sample points (see notebook.md)."""
+    """Land-use classes used for the sample points (see lab-notebook.md)."""
     SOYBEAN = "Soybean"
     PASTURE = "Pasture"
     FOREST = "Forest"
@@ -65,43 +65,40 @@ class LandUseClass(Enum):
 
 @dataclass(frozen=True)
 class LandUse:
-    """A place plus the land-use classes it may belong to. More than one
-    class means the label is uncertain or changes over time (e.g. pasture
-    being converted to cropland)."""
+    """A labelled sample point: a string id, where it is, the land-use
+    classes it may belong to, and a description. More than one class means
+    the label is uncertain or changes over time (e.g. pasture being
+    converted to cropland)."""
 
-    place: Place
-    classes: Sequence[LandUseClass]  # stored as a tuple, see __post_init__
+    id: str  # short unique label, e.g. "FOR_FS"
+    location: _2DCoord
+    classes: Sequence[LandUseClass]  # stored as a tuple
+    description: str
 
     def __post_init__(self):
         if not self.classes:
             raise ValueError("LandUse needs at least one class")
-        # Accept a list from callers, store an immutable tuple.
+        # Frozen dataclass: tidy fields with object.__setattr__.
         object.__setattr__(self, "classes", tuple(self.classes))
-
-    # Pass-throughs so a LandUse can be used wherever a Place was,
-    # e.g. probe(*land_use.coords, year) or land_use.abbrev in labels.
-    @property
-    def name(self):
-        return self.place.name
-
-    @property
-    def x(self):
-        return self.place.x
-
-    @property
-    def y(self):
-        return self.place.y
-
-    @property
-    def coords(self):
-        return self.place.coords
 
     @property
     def abbrev(self):
-        """First 3 letters of the first class + '_' + the place's initials,
-        e.g. FOREST + 'Forest Sinop' -> 'FOR_FS'."""
-        return f"{self.classes[0].name[:3]}_{self.place.abbrev}"
+        """Same as id; kept so code written for Place (place.abbrev) still works."""
+        return self.id
+
+    @property
+    def x(self):
+        return self.location.x
+
+    @property
+    def y(self):
+        return self.location.y
+
+    @property
+    def coords(self):
+        """(lon, lat) tuple, e.g. for probe(*land_use.coords, year)."""
+        return (self.x, self.y)
 
     def __str__(self):
         names = ", ".join(c.value for c in self.classes)
-        return f"{self.place.name}: {names}"
+        return f"{self.id} located at {self.location}: {names} ({self.description})"

@@ -47,6 +47,6 @@ python -m scripts.m00_smoke
 | `scripts/` | Python scripts, one per module step (`mXX_*.py`) |
 | `notebooks/` | Jupyter notebooks |
 | `places.py`, `lib/` | Named sample points (lon, lat) and shared helpers (e.g. cosine similarity) used across modules |
-| `notebook.md` | Lab notebook: findings and labelled sample points |
+| `lab-notebook.md` | Lab notebook: findings and labelled sample points |
 | `capstone/` | `tcorn` package for the capstone pipeline (not yet run end to end) |
 | `data/`, `outputs/` | Inputs and module outputs, not tracked in git |

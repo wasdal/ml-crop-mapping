@@ -23,11 +23,13 @@
 
 ### Module 1: single-pixel cosine similarity (`notebooks/m01_similarity.ipynb`)
 
-One pixel per point, 10 points, 2017–2025. Numbers and details are in the notebook.
+One pixel per point, 10 points, 2017–2025, plus one 5×5 block. Numbers and details are in the notebook.
 
 - **Class beats distance**: same-class points hundreds of km apart match better than nearby points of different classes.
 - **Soybean and forest are consistent; pasture isn't**: pasture covers very different surfaces and will need many samples.
 - **Crops look alike**: sugarcane resembles soybean, so crop vs crop (corn vs soy) will be the hard part.
 - **Water and urban are the most distinct classes.**
 - **Similarity levels shift between years**: compare within a year, not against one fixed threshold. A cosine similarity score only means something next to other scores from the same year. One pair of points can score quite differently from year to year even though neither point has changed.
-- **Most points are stable across years, except PAS_PS1**: it drifts toward cropland (possible conversion, unconfirmed). Check imagery before using it as a pasture reference.
+- **PAS_PS1 looks like it's changing**: it drifts toward cropland (possible conversion, unconfirmed). Check imagery before using it as a pasture reference.
+- **Most points are stable over eight years, some less so**: forest, urban, sugarcane and savanna points drift more than the rest (causes unconfirmed), so labels may need checking per year.
+- **Pixels inside a field are almost identical**: away from edges one pixel stands in for its field, and averaging a small patch makes a slightly misplaced point matter less (tested on one soybean field only).

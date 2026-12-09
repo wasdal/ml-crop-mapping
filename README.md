@@ -9,7 +9,7 @@ TESSERA is a foundation model that summarises a full year of Sentinel-1 and Sent
 | # | Module | Status |
 |---|---|---|
 | 0 | Set up the lab | ✅ done |
-| 1 | First contact with an embedding | in progress |
+| 1 | First contact with an embedding | ✅ done |
 | 2 | How TESSERA is built | |
 | 3 | Getting data out: points, regions, patches, GeoTIFFs | |
 | 4 | Seeing structure without labels | |
@@ -31,7 +31,7 @@ conda activate tessera
 pip install -r requirements.txt
 ```
 
-Later modules also use scikit-learn, geopandas, matplotlib, pyyaml, joblib, pystac-client, planetary-computer, rioxarray and geobr (see Module 0 of the learning path).
+Later modules also use scikit-learn, geopandas, pyyaml, joblib, pystac-client, planetary-computer, rioxarray and geobr (see Module 0 of the learning path).
 
 Run scripts from the repo root:
 

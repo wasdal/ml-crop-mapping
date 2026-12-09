@@ -8,7 +8,7 @@ A personal learning workspace for the **TESSERA Hands-On Learning Path** (`docs/
 
 **Use only `docs/tessera_learning_path.md` as a reference.** Every other file in `docs/` is the user's personal reading: don't read it, cite it, follow its advice or follow "Review §…" pointers into it.
 
-The user is working through the modules in order (Module 0 done). Treat it as a learning project: the path asks the learner to **type code themselves** for Modules 1–4, so explain and guide rather than writing whole module solutions unless asked.
+The user is working through the modules in order (Modules 0–1 done). Treat it as a learning project: the path asks the learner to **type code themselves** for Modules 1–4, so explain and guide rather than writing whole module solutions unless asked.
 
 ## Environment and commands
 

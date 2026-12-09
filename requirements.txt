@@ -1,4 +1,5 @@
 geotessera==0.11.1
 jupyterlab
+matplotlib
 numpy
 pandas

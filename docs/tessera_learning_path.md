@@ -222,9 +222,9 @@ Forest should stay very stable from year to year. A crop field changes more, bec
 
 ### Checkpoint
 
-- [ ] `outputs/m01/similarity_2024.csv` exists.
-- [ ] You can explain why A1–A2 similarity is high even though they are 300 km apart.
-- [ ] You found that crop pixels change more between years than forest pixels, and you can say why.
+- [x] `outputs/m01/similarity_2024.csv` exists.
+- [x] You can explain why A1–A2 similarity is high even though they are 300 km apart.
+- [x] You found that crop pixels change more between years than forest pixels, and you can say why.
 
 ---
 

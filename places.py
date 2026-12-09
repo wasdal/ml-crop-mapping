@@ -71,7 +71,7 @@ MT_Urban_Sorriso = LandUse(
     id="URB_US",
     location=_2DCoord(-55.735711, -12.539694),
     classes=[LandUseClass.URBAN],
-    description="Urban area in Sorriso town, MT"
+    description="Sorriso town, MT"
 )
 
 MT_Water_Represa_de_Manso = LandUse(

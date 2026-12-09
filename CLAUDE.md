@@ -38,8 +38,8 @@ geotessera info
 | `docs/` (everything else) | The user's personal reading. Not a reference; don't use. |
 | `scripts/mXX_*.py` | Python scripts, one per module step, `XX` = two-digit module number. |
 | `notebooks/` | Jupyter notebooks (`.ipynb`), e.g. `notebooks/capstone.ipynb` for capstone steps C1–C5. |
-| `places.py` | Shared registry of named sample points (`Place` instances) that scripts import with `from places import *`. |
-| `lib/places.py` | The `Place` / `_2DCoord` classes behind it. `Place.x` is lon, `Place.y` is lat. `Place.coords` gives `(lon, lat)` for `probe(*place.coords, year)`; `Place.abbrev` gives initials for labels. |
+| `places.py` | Shared registry of named sample points (`LandUse` instances wrapping a `Place`; `South_Atlantic` stays a plain `Place`) that scripts import with `from places import *`. |
+| `lib/places.py` | The `Place` / `_2DCoord` classes behind it, plus `LandUse` (a `Place` and a list of possible `LandUseClass` enum values). `Place.x` is lon, `Place.y` is lat. `Place.coords` gives `(lon, lat)` for `probe(*place.coords, year)`; `Place.abbrev` is a short label passed at creation; `LandUse.abbrev` prefixes it with 3 letters of the first class (e.g. `FOR_FS`). |
 | `lib/distances.py` | Shared similarity helpers (`cosine(a, b)`), imported by scripts and notebooks as `from lib.distances import cosine`. |
 | `notebook.md` | Lab notebook: an **Insights** section and a **Sample points** table. The capstone report is built from it. |
 | `outputs/module_N/` | Files each module writes (the path says `outputs/mXX/`; follow the repo). Gitignored. |
@@ -50,7 +50,7 @@ geotessera info
 How the pieces connect:
 
 - `scripts/`, `notebooks/` and `places.py` import from the repo root (`places.py` itself imports `lib.places`), so they only work when the root is on `sys.path`; for scripts that means running them with `python -m scripts.<name>` from the root.
-- `places.py` and the `notebook.md` sample-points table describe the same points and must stay in sync: the table's last column gives each point's `places.py` name. New land-cover points follow `MT_<Class>_<Location>` (ASCII only, e.g. `MT_Savanna_Chapada_dos_Guimaraes`); the three older points (`MT_Sorriso_1`, `MT_Lago_de_Manso`, `South_Atlantic`) predate that convention.
+- `places.py` and the `notebook.md` sample-points table describe the same points and must stay in sync: the table's last column gives each point's `places.py` name. New land-cover points follow `MT_<Class>_<Location>` (ASCII only, e.g. `MT_Savanna_Chapada_dos_Guimaraes`); the one exception is `South_Atlantic`, an open-ocean test point that predates the convention and is not in the table.
 - Later modules reuse earlier modules' outputs from `outputs/`, so don't delete or rename files there.
 
 ## Conventions and data gotchas

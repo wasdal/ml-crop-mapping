@@ -2,18 +2,18 @@
 
 ## Sample points
 
-| Class | Location | Lon | Lat | `places.py` name |
-|---|---|---|---|---|
-| Soybean | Around Sorriso | -55.934477 | -12.561961 | `MT_Soybean_Sorriso` |
-| Soybean | Around Lucas do Rio Verde | -56.078483 | -13.186248 | `MT_Soybean_Lucas_do_Rio_Verde` |
-| Pasture | Around Sorriso | -56.916063 | -11.868423 | `MT_Pasture_Sorriso_1` |
-| Pasture | Around Sorriso | -55.717723 | -12.760394 | `MT_Pasture_Sorriso_2` |
-| Forest | Around Alta Floresta | -55.642879 | -9.527715 | `MT_Forest_Alta_Floresta` |
-| Forest | Around Sinop | -55.683720 | -11.906305 | `MT_Forest_Sinop` |
-| Natural savanna | Around Chapada dos Guimarães | -55.770771 | -15.418640 | `MT_Savanna_Chapada_dos_Guimaraes` |
-| Sugarcane | Around Barra do Bugres | -57.250080 | -15.055777 | `MT_Sugarcane_Barra_do_Bugres` |
-| Urban area | Sorriso town | -55.735711 | -12.539694 | `MT_Urban_Sorriso` |
-| Water reservoir | Represa de Manso | -55.649015 | -14.828513 | `MT_Water_Represa_de_Manso` |
+| # | Class | Location | Lon | Lat | `id` | `places.py` name |
+|---|---|---|---|---|---|---|
+| 1 | Soybean | Around Sorriso | -55.934477 | -12.561961 | `SOY_SRR` | `MT_Soybean_Sorriso` |
+| 2 | Soybean | Around Lucas do Rio Verde | -56.078483 | -13.186248 | `SOY_LRV` | `MT_Soybean_Lucas_do_Rio_Verde` |
+| 3 | Pasture | Around Sorriso | -56.916063 | -11.868423 | `PAS_PS1` | `MT_Pasture_Sorriso_1` |
+| 4 | Pasture | Around Sorriso | -55.717723 | -12.760394 | `PAS_PS2` | `MT_Pasture_Sorriso_2` |
+| 5 | Forest | Around Alta Floresta | -55.642879 | -9.527715 | `FOR_FAF` | `MT_Forest_Alta_Floresta` |
+| 6 | Forest | Around Sinop | -55.683720 | -11.906305 | `FOR_FS` | `MT_Forest_Sinop` |
+| 7 | Natural savanna | Around Chapada dos Guimarães | -55.770771 | -15.418640 | `SAV_SCG` | `MT_Savanna_Chapada_dos_Guimaraes` |
+| 8 | Sugarcane | Around Barra do Bugres | -57.250080 | -15.055777 | `SUG_SBB` | `MT_Sugarcane_Barra_do_Bugres` |
+| 9 | Urban area | Sorriso town | -55.735711 | -12.539694 | `URB_US` | `MT_Urban_Sorriso` |
+| 10 | Water reservoir | Represa de Manso | -55.649015 | -14.828513 | `WAT_WRM` | `MT_Water_Represa_de_Manso` |
 
 ## Insights
 

@@ -50,7 +50,7 @@ geotessera info
 How the pieces connect:
 
 - `scripts/`, `notebooks/` and `places.py` import from the repo root (`places.py` itself imports `lib.places`), so they only work when the root is on `sys.path`; for scripts that means running them with `python -m scripts.<name>` from the root.
-- `places.py` and the `lab-notebook.md` sample-points table describe the same points and must stay in sync: the table's last column gives each point's `places.py` name. New land-cover points follow `MT_<Class>_<Location>` (ASCII only, e.g. `MT_Savanna_Chapada_dos_Guimaraes`); the one exception is `South_Atlantic`, an open-ocean test point that predates the convention and is not in the table.
+- `places.py` and the `lab-notebook.md` sample-points table describe the same points and must stay in sync: the table's `id` column gives each point's `LandUse.id` and the last column its `places.py` name. New land-cover points follow `MT_<Class>_<Location>` (ASCII only, e.g. `MT_Savanna_Chapada_dos_Guimaraes`); the one exception is `South_Atlantic`, an open-ocean test point that predates the convention and is not in the table.
 - Later modules reuse earlier modules' outputs from `outputs/`, so don't delete or rename files there.
 
 ## Conventions and data gotchas
